@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#ffffff;
+}
+.navbar{
+    width:100%;
+    height:70px;
+    background:whitesmoke;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    border-bottom:1px solid #2c2c2c;
+    position: sticky;
+    top: 0;
+}
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#25343F;
+}
+.menu{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+.menu a{
+    text-decoration:none;
+    color:#2c2c2c;
+    font-size:14px;
+    transition: 0.3s;
+}
+.search{
+    padding:8px 35px 8px 12px;
+    border:1px solid #ddd;
+    border-radius:20px;
+    outline:none;
+}
+.hero{
+    background: whitesmoke;
+    border-radius: 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+    margin: 20px 20px;
+}
+.text h1{
+    font-size:32px;
+    line-height:1.2;
+    color:#25343F;
+}
+.btn{
+    padding: 8px 15px;
+    border: 2px solid #0d744b;
+    border-radius: 50px;
+    margin-left: 50px;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    background-color: #22a45d;
+    color: whitesmoke;
+    justify-content: space-between;
+}
+.image-h1 img{
+    width:500px;
+}
+.featured{
+    text-align: center;
+}
+.categories{
+    margin:1px 0 20px;
+    text-align:center;
+    color:#25343F;
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid #2c2c2c;
+}
+.small-box{
+    background:whitesmoke;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    margin: 40px 10px;
+    cursor: pointer;
+}
+.discount-section{
+    display:flex;
+    gap:70px;
+    margin:10px 0;
+}
+.discount-card{
+    background:#F6F4E8;
+    margin: 10px;
+    border-radius:20px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor: pointer;
+}
+.discount-card h2{
+    font-size:24px;
+    color:#25343F;
+}
+.discount-card p{
+    margin:10px 0;
+    color:#25343F;
+}
+.discount-card img{
+    width:220px;
+}
+.p{
+    color: #25343F;
+}
